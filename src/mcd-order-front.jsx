@@ -14,35 +14,35 @@ const menus = [
     id: 1,
     name: "ハンバーガー",
     price: 200,
-    image: "/images/image01.png",
+    image: "/images/image01.svg",
     description: "定番のハンバーガー"
   },
   {
     id: 2,
     name: "チーズバーガー",
     price: 250,
-    image: "/images/image02.png",
+    image: "/images/image02.svg",
     description: "チーズ入りの人気メニュー"
   },
   {
     id: 3,
     name: "ダブルバーガー",
     price: 350,
-    image: "/images/image03.png",
+    image: "/images/image03.svg",
     description: "ボリューム満点のバーガー"
   },
   {
     id: 4,
     name: "ポテト",
     price: 180,
-    image: "/images/image04.png",
+    image: "/images/image04.svg",
     description: "サイドメニュー"
   },
   {
     id: 5,
     name: "コーラ",
     price: 150,
-    image: "/images/image05.png",
+    image: "/images/image05.svg",
     description: "ドリンク"
   }
 ];
